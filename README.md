@@ -1,2 +1,2 @@
 # Cactaceas-app
-Proyecto modular: Aplicación en python para la investigación y monitoreo de cactáceas
+Proyecto modular: Aplicación android en python para la investigación y monitoreo de cactáceas
